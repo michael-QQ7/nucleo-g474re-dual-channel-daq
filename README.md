@@ -4,7 +4,8 @@ A two-channel analog front end that plugs into the Arduino headers of an ST NUCL
 
 **Status:** layout and file review complete. The board has not been ordered, built or tested on hardware.
 
-![Routing review](analysis/review_page2.png)
+<img width="1520" height="2020" alt="image" src="https://github.com/user-attachments/assets/51248e35-3fa9-4cea-9dec-9bcaa5d5e59d" />
+
 
 ## Specifications
 
