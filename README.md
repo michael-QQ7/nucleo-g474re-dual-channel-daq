@@ -1,6 +1,6 @@
 # NUCLEO-G474RE Dual-Channel DAQ Shield
 
-A two-channel analog front end that plugs into the Arduino headers of an ST NUCLEO-G474RE. It measures the voltage and current of a platinum heating wire. The board name in the design files is `pt_vi_shield`, version **v0.2**.
+A two-channel analog front end that plugs into the Arduino headers of an ST NUCLEO-G474RE. It measures the voltage and current of a platinum heating wire.
 
 **Status:** layout and file review complete. The board has not been ordered, built or tested on hardware.
 
