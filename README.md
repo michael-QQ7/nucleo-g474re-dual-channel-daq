@@ -2,8 +2,7 @@
 
 A two-channel analog front end that plugs into the Arduino headers of an ST NUCLEO-G474RE. It measures the voltage and current of a platinum heating wire.
 
-**Status:** layout and file review complete. The board has not been ordered, built or tested on hardware.
-
+**Status:** layout and file review complete. The board has not been built
 <img width="1520" height="2020" alt="image" src="https://github.com/user-attachments/assets/51248e35-3fa9-4cea-9dec-9bcaa5d5e59d" />
 
 
