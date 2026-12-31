@@ -19,7 +19,9 @@ A two-channel analog front end that plugs into the Arduino headers of an ST NUCL
 | Ideal scale | 8.692 V/V | 8 A/V with a 2.5 mΩ shunt, zero at VREF/2 |
 | Low-pass corner | about 1.38 kHz | about 1.38 kHz |
 
-Board: 58.00 × 53.34 mm, 2 layers, 1.6 mm. Designed in LCEDA Pro (嘉立创EDA 专业版) 4.1.140.
+Board: 58.00 × 53.34 mm, 2 layers, 1.6 mm. Designed in LCEDA Pro (嘉立创EDA 专业版) 4.1.
+
+The front carries a framed `MichaelQ` maker's mark. It is a solder-mask opening over the ground pour, so it shows as bare metal ([rendered view](analysis/pt_vi_shield_render_top.png)). Copper, drills and silkscreen are unchanged from the version covered by the design review.
 
 The scales are calculated values. Calibrate against the measured reference voltage, zero point and known inputs.
 
@@ -30,7 +32,7 @@ The scales are calculated values. Calibrate against the measured reference volta
 | `manufacturing/` | Gerber ZIP, BOM, pick-and-place files, STEP model |
 | `lceda/pt_vi_shield/` | LCEDA Pro project; open `pt_vi_shield.eprj3` and keep the folder intact |
 | `schematic/` | Schematic as PDF and PNG |
-| `analysis/` | Three-page design review (Chinese), pin-by-pin check, board views, Nucleo overlay, 1:1 print |
+| `analysis/` | Three-page design review (Chinese), pin-by-pin check, board views, rendered top view, Nucleo overlay, 1:1 print |
 
 ## Ordering
 
@@ -39,7 +41,7 @@ The scales are calculated values. Calibrate against the measured reference volta
 - The J1 silkscreen outline is trimmed clear of the pads.
 - The two solder-paste openings of R7 are removed.
 
-SHA-256 of the ZIP: `73dcca5948af8428e5d0096df8369dd7e264496c1a9486a8b2858d0d840b2bd0`
+SHA-256 of the ZIP: `eced99813003162ebae69d1e40808762ea53b28138d1d2a6da5db8b79dd3fccc`
 
 Before ordering, print `analysis/pt_vi_shield_print_1to1_A4.pdf` at 100 % and check the holes against the real Nucleo board.
 
